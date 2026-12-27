@@ -1,0 +1,33 @@
+{
+ "n": 5063,
+ "name": "Animated Shorts Guide",
+ "function": "Interactive animated shorts guide with educational guidance, myths and truths and FAQs",
+ "palette": "#9bf6ff",
+ "layout": "strip",
+ "port": 50630,
+ "defaults": [
+  16.0,
+  4.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  12.0,
+  1.5,
+  12.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (animated shorts)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"34\" width=\"80\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\"/><path d=\"M52 48 l24 12-24 12 Z\" fill=\"#9bf6ff\"/><path d=\"M28 34 v52 M92 34 v52 M28 47 h-8 M28 73 h-8 M100 47 h-8 M100 73 h-8\" stroke=\"#9bf6ff\" stroke-width=\"5\"/></svg>"
+}

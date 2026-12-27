@@ -1,0 +1,10 @@
+name: ara5063
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Animated Shorts Guide — Interactive animated shorts guide with educational guidance, myths and truths and FAQs (ARA 5063, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5063:
+    main: src/main.cr
